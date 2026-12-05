@@ -18,7 +18,9 @@ An iPhone 13 (128 GB) with less than 200 MB free entered a Recovery Mode loop af
 | System Data | 74 GB | 6 GB |
 | Device state | Stuck in Recovery Mode | Booted normally |
 
-**System Data fell by approximately 91.9% (68 GB).** Verification of individual photos, WhatsApp conversations and other files has not been confirmed. See the [recovery report](docs/recovery-report.md) for the evidence and the two USB failures.
+**The owner confirmed no data loss.** Photos, WhatsApp conversations, other apps and their data, and saved passwords were all preserved on this iPhone.
+
+System Data fell by approximately **91.9% (68 GB)**. The [recovery report](docs/recovery-report.md) records the outcome and the two USB failures.
 
 ## Before starting
 

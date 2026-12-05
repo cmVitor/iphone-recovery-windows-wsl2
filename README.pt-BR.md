@@ -18,7 +18,9 @@ Um iPhone 13 (128 GB) com menos de 200 MB livres entrou em um ciclo de Recovery 
 | Dados do Sistema | 74 GB | 6 GB |
 | Estado do aparelho | Preso em Recovery Mode | Iniciou normalmente |
 
-**Os Dados do Sistema diminuíram aproximadamente 91,9% (68 GB).** A verificação individual de fotos, conversas do WhatsApp e outros arquivos ainda não foi confirmada. Consulte o [relato da recuperação](docs/recovery-report.md) para ver as evidências e as duas falhas de USB.
+**O dono do iPhone confirmou que não perdeu nenhum dado.** Fotos, conversas do WhatsApp, outros aplicativos e seus dados, e senhas salvas foram preservados neste aparelho.
+
+Os Dados do Sistema diminuíram aproximadamente **91,9% (68 GB)**. O [relato da recuperação](docs/recovery-report.md) registra o resultado e as duas falhas de USB.
 
 ## Antes de começar
 

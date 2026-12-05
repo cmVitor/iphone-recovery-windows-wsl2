@@ -11,7 +11,7 @@
 | After the update | Normal boot, System Data 6 GB, approximately 68 GB lower |
 | Host | Windows, WSL2 with Ubuntu 22.04, usbipd-win 5.3.0, libusb 1.0.25 |
 
-The device booted normally after the Update without a factory reset. The recovery prioritized photos and WhatsApp conversations. Verification of individual files and conversations has not been confirmed.
+The device booted normally after the Update without a factory reset. After recovery, the owner checked the phone and confirmed that all personal data was preserved, including photos, WhatsApp conversations, other apps and their data, and saved passwords. The owner reported no data loss on this device.
 
 ## Backup and initial diagnosis
 
