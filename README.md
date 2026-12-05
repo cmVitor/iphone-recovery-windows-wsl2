@@ -1,17 +1,24 @@
-# iPhone full-storage recovery on Windows and WSL2
+# iPhone Full Storage Recovery — Windows & WSL2
+
+**Recovering an iPhone stuck in Recovery Mode after a full-storage update failure, without a Mac or factory reset.**
+
+![Windows](https://img.shields.io/badge/Windows-46627A)
+![WSL2](https://img.shields.io/badge/WSL2-46627A)
+![Successful Recovery](https://img.shields.io/badge/Successful%20Recovery-356B50)
+![iPhone 13](https://img.shields.io/badge/iPhone%2013-555555)
+[![CC BY 4.0](https://img.shields.io/badge/CC%20BY%204.0-555555)](LICENSE)
 
 [Leia em português brasileiro](README.pt-BR.md)
 
-An iPhone 13 with less than 200 MB free entered a Recovery Mode loop after Apple Devices failed to finish an iOS update. The update log pointed to a Cryptex1 disk image that could not be preallocated. On December 5, 2026, the phone booted normally after an Update to iOS 27.2.1 (24B156) using Windows and WSL2, with no Mac or factory reset. Verification of individual photos, WhatsApp conversations and other files has not been confirmed.
+An iPhone 13 (128 GB) with less than 200 MB free entered a Recovery Mode loop after Apple Devices failed to finish an update. The log showed a Cryptex1 preallocation error. The phone booted normally after the Update on December 5, 2026.
 
-**System Data on the same 128 GB iPhone** (each full block represents approximately 4 GB)
+| Metric | Before | After |
+| --- | --- | --- |
+| iOS | 18.6.2 (before the failed update) | 27.2.1 (24B156) |
+| System Data | 74 GB | 6 GB |
+| Device state | Stuck in Recovery Mode | Booted normally |
 
-```text
-Before  ██████████████████▌  74 GB
-After   █▌                   6 GB
-```
-
-System Data fell by approximately 68 GB. See the [recovery report](docs/recovery-report.md) for the evidence and the two USB failures encountered along the way.
+**System Data fell by approximately 91.9% (68 GB).** Verification of individual photos, WhatsApp conversations and other files has not been confirmed. See the [recovery report](docs/recovery-report.md) for the evidence and the two USB failures.
 
 ## Before starting
 

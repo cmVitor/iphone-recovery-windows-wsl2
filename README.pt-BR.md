@@ -1,17 +1,24 @@
-# Recuperação de iPhone com armazenamento cheio no Windows e WSL2
+# Recuperação de iPhone com armazenamento cheio — Windows e WSL2
+
+**Recuperação de um iPhone preso em Recovery Mode após uma falha de atualização por falta de espaço, sem Mac nem restauração de fábrica.**
+
+![Windows](https://img.shields.io/badge/Windows-46627A)
+![WSL2](https://img.shields.io/badge/WSL2-46627A)
+![Recuperação bem-sucedida](https://img.shields.io/badge/Recupera%C3%A7%C3%A3o%20bem--sucedida-356B50)
+![iPhone 13](https://img.shields.io/badge/iPhone%2013-555555)
+[![CC BY 4.0](https://img.shields.io/badge/CC%20BY%204.0-555555)](LICENSE)
 
 [Read in English](README.md)
 
-Um iPhone 13 com menos de 200 MB livres entrou em um ciclo de Recovery Mode depois que o Apple Devices falhou ao concluir uma atualização. O log apontou uma falha de prealocação para a imagem de disco do Cryptex1. Em 5 de dezembro de 2026, o aparelho voltou a iniciar normalmente após uma atualização para o iOS 27.2.1 (24B156) no Windows com WSL2, sem Mac nem restauração de fábrica. A verificação individual de fotos, conversas do WhatsApp e outros arquivos ainda não foi confirmada.
+Um iPhone 13 (128 GB) com menos de 200 MB livres entrou em um ciclo de Recovery Mode depois que o Apple Devices falhou ao concluir uma atualização. O log registrou um erro de prealocação do Cryptex1. O aparelho voltou a iniciar normalmente após a atualização em 5 de dezembro de 2026.
 
-**Dados do Sistema no mesmo iPhone de 128 GB** (cada bloco inteiro representa aproximadamente 4 GB)
+| Indicador | Antes | Depois |
+| --- | --- | --- |
+| iOS | 18.6.2 (antes da atualização que falhou) | 27.2.1 (24B156) |
+| Dados do Sistema | 74 GB | 6 GB |
+| Estado do aparelho | Preso em Recovery Mode | Iniciou normalmente |
 
-```text
-Antes   ██████████████████▌  74 GB
-Depois  █▌                   6 GB
-```
-
-Os Dados do Sistema diminuíram cerca de 68 GB. O [relato da recuperação](docs/recovery-report.md) reúne as evidências e descreve as duas falhas de USB encontradas durante o procedimento.
+**Os Dados do Sistema diminuíram aproximadamente 91,9% (68 GB).** A verificação individual de fotos, conversas do WhatsApp e outros arquivos ainda não foi confirmada. Consulte o [relato da recuperação](docs/recovery-report.md) para ver as evidências e as duas falhas de USB.
 
 ## Antes de começar
 
